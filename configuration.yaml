@@ -50,6 +50,7 @@ skills:
   testing:
     - "Playwright"
     - "Nightwatch.js"
+    - "Selenium"
     - "K6"
     - "Postman"
     - "Protractor"
@@ -61,7 +62,7 @@ skills:
   ci_cd:
     - "GitHub Actions"
     - "GitLab CI"
-    - "Jenkins"
+    - "Git"
   infrastructure:
     - "Docker"
     - "Kubernetes"
