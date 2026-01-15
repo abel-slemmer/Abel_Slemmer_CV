@@ -1,0 +1,74 @@
+header:
+  name: "Ábel Sebestyén Slemmer"
+  website: "https://github.com/abel-slemmer"
+  websiteDisplayName: "github.com/abel-slemmer"
+  email: "mailto:slemmer.abel@gmail.com"
+  phone: "+36703140832"
+  github: "https://github.com/abel-slemmer"
+  linkedin: "https://www.linkedin.com/in/%C3%A1bel-slemmer-074b06179/"
+introduction: "Senior Software Engineer in Test with 6+ years of experience specializing in test automation and CI/CD pipeline development. Led QA team of 3 engineers within a 15-person Scrum team delivering a successful application, reducing test execution time by 4x while significantly improving coverage. Expert in Playwright, Nightwatch.js, and GitHub Actions with proven ability to build scalable testing frameworks that accelerate delivery without compromising quality. AWS Certified Cloud Practitioner."
+education:
+  - location: "Budapest, Hungary"
+    name: "Progmasters"
+    date: "2018-2019"
+    degree: "Full-stack developer bootcamp"
+employment:
+  - location: "Budapest, Hungary"
+    company: "Diligent - Secure File Sharing"
+    date: "Apr 2022 - Present"
+    responsibilities:
+      - "Led the development and maintenance of a test automation suite."
+      - "Reduced test execution time by 4x and significantly improved test coverage."
+      - "Integrated GitHub Actions for continuous deployment and testing."
+      - "Managed releases and coordinated deployment processes."
+      - "Leveraged AI tools daily for test case generation, code review, and quality improvements, significantly enhancing team productivity and test coverage."
+      - "Conducted manual validation of critical user stories."
+      - "Evaluated database performance using k6 testing tools and visualized results with Grafana for analysis."
+  - location: "Budapest, Hungary"
+    company: "EPAM - Cerner PowerChart"
+    date: "Jan 2021 - Apr 2022"
+    responsibilities:
+      - "Automated test cases using Eggplant and RQM for a large-scale healthcare system."
+      - "Collaborated with and supported 5 cross-functional development teams across the organization."
+      - "Conducted API testing using Postman to validate critical integrations."
+      - "Worked on legacy systems with microservices architecture, contributing ideas for improvement."
+      - "Administered 100+ test runs and maintained comprehensive test run reports for stakeholder visibility."
+  - location: "Budapest, Hungary"
+    company: "Lechner Tudásközpont - Smart City"
+    date: "Jun 2019 - Jan 2021"
+    responsibilities:
+      - "Developed and maintained end-to-end BDD tests with Protractor."
+      - "Introduced CI/CD pipeline for a greenfield project using GitLab CI."
+      - "Supported multiple cross-functional projects ensuring high quality standards."
+projects:
+  - title: "Web Scraping"
+    website: "https://github.com/abel-slemmer"
+    contributions:
+      - "Developed automated web scraping system collecting data from various websites daily."
+      - "Implemented robust error handling and data validation to ensure data quality and reliability."
+skills:
+  testing:
+    - "Playwright"
+    - "Nightwatch.js"
+    - "K6"
+    - "Postman"
+    - "Protractor"
+    - "Eggplant"
+  languages:
+    - "JavaScript"
+    - "TypeScript"
+    - "Bash"
+  ci_cd:
+    - "GitHub Actions"
+    - "GitLab CI"
+    - "Jenkins"
+  infrastructure:
+    - "Docker"
+    - "Kubernetes"
+    - "AWS (Certified Cloud Practitioner)"
+    - "Grafana"
+    - "Linux"
+  other:
+    - "Bun"
+    - "Node.js"
+    - "RQM"
